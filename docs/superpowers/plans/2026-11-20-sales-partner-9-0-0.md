@@ -252,7 +252,7 @@ Rulings.
 
     Add one sentence: "These follow the server's sizes in `config/instances/webspenser.json`; when the server's sizes or providers change, the operator updates this table in a plugin release."
   - **`## Setup`:**
-    1. In claude.ai, add the custom connector `Webspenser Scraping` at `https://n8n.webspenser.cloud/mcp/webspenser-scraping` and sign in with n8n.
+    1. In claude.ai, add the custom connector `Webspenser Scraping` at `https://n8n.webspenser.com/mcp/webspenser-scraping` and sign in with n8n.
     2. Attach it to the prospect routine.
     3. Never attach the `N8N Webspenser Newsletter` connector: it exposes n8n's instance tools, which the root guard denies.
     4. There are no pinned values and no `bindings/scraping.md`.

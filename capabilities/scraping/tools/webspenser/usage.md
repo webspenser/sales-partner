@@ -313,7 +313,7 @@ These follow the server's sizes in `config/instances/webspenser.json`; when the 
 
 1. In claude.ai (Settings → Connectors → Add custom connector), add the
    connector `Webspenser Scraping` at
-   `https://n8n.webspenser.cloud/mcp/webspenser-scraping` and sign in
+   `https://n8n.webspenser.com/mcp/webspenser-scraping` and sign in
    with n8n. Webspenser runs the server and its scraping accounts; the
    instance holds no key for them.
 2. Attach it to the prospect routine (`/sales-partner:schedule`).
